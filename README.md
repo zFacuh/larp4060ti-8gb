@@ -12,6 +12,8 @@ files the user supplies.
 copy of the game. It is not affiliated with or endorsed by the game's
 developer or publisher.
 
+> **RTX 4060 Ti 8GB (1080p) Fork Preset:** Este fork incluye un preset preconfigurado (lanzador `series-x-1080p.cmd`, variables optimizadas en `bin/launch.ps1`, perfil `settings.ini` con DLSS 4 Quality + DLSS FG 2x + Reflex Boost y asistente de configuracion para 8 GB VRAM + mando Xbox/GameSir) en **[`presets/rtx-4060ti-8gb/`](presets/rtx-4060ti-8gb/README.md)**. Aplicado sobre el paquete oficial `LarpCity v1.2.4 FULL` (sin incluir binarios propietarios).
+
 > **Questions, Saves & Setup Help:** Use **[GitHub Discussions (Q&A)](https://github.com/gamingwithhomie/larp/discussions)** or join **[Fluxer](https://fluxer.gg/AIsq2bg7)** (keep **GitHub Issues** for bug reports with `zip-logs`).
 >
 > **Want to Help Review or Contribute?** Read **[CONTRIBUTING.md](CONTRIBUTING.md)** and check the **[Maintainer & Triage Call (#909)](https://github.com/gamingwithhomie/larp/discussions/909)**.
