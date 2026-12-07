@@ -12,7 +12,18 @@ files the user supplies.
 copy of the game. It is not affiliated with or endorsed by the game's
 developer or publisher.
 
-> **RTX 4060 Ti 8GB (1080p) Fork Preset:** Este fork incluye un preset preconfigurado (lanzador `series-x-1080p.cmd`, variables optimizadas en `bin/launch.ps1`, perfil `settings.ini` con DLSS 4 Quality + DLSS FG 2x + Reflex Boost y asistente de configuracion para 8 GB VRAM + mando Xbox/GameSir) en **[`presets/rtx-4060ti-8gb/`](presets/rtx-4060ti-8gb/README.md)**. Aplicado sobre el paquete oficial `LarpCity v1.2.4 FULL` (sin incluir binarios propietarios).
+> **Presets RTX 4060 Ti 8GB (1080p / Windows) sobre LarpCity v1.2.4 FULL**
+>
+> Este repositorio es un fork con **presets y scripts de optimizacion** para tarjetas **NVIDIA RTX 4060 Ti 8GB** (1080p, 32 GB RAM, SSD, mando Xbox/GameSir). **No incluye `larp.exe`, DLLs de DLSS/FSR ni archivos del juego**: se aplica encima del paquete oficial **LarpCity v1.2.4 FULL** (`larpcity/larp`).
+>
+> - **Descarga del preset listo para usar:** [**Releases -> `larp-v1.2.4-preset-rtx4060ti-8gb.zip`**](https://github.com/zFacuh/larp4060ti-8gb/releases/latest) *(NO bajes el `Source code (zip)`)*
+> - **Instalacion rapida (ya teniendo LarpCity v1.2.4 FULL):**
+>   1. Abre tu carpeta `Larp\` de **LarpCity v1.2.4 FULL** (donde estan `bin\larp.exe`, `configure.cmd`, `series-s.cmd`).
+>   2. Extrae el contenido de `larp-v1.2.4-preset-rtx4060ti-8gb.zip` **directamente en `Larp\`** reemplazando `options.ini` y `bin\launch.ps1` (sin crear `Larp\Larp\`).
+>   3. Ejecuta `configure.cmd` y selecciona la carpeta con `game_scarlett_master.exe` (si no lo habias configurado).
+>   4. Clic derecho en `setup-rtx4060ti-RunAsAdmin.bat` -> **Ejecutar como administrador** (Shader Heap `1024 MiB`, exclusion de Defender en `cache\pipelines` y opcion de Pagefile administrado; reinicia si cambias el Pagefile).
+>   5. *(Si tu CPU tiene iGPU)* Configura `Larp\bin\larp.exe` en **Alto rendimiento** en Configuracion de Windows -> Pantalla -> Graficos, cierra Steam/apps con alto uso de VRAM y abre **`series-x-1080p.cmd`**.
+> - **Guia tecnica y ajustes (`F9`/`F10`, teclado/mouse):** **[`presets/rtx-4060ti-8gb/README.md`](presets/rtx-4060ti-8gb/README.md)**
 
 > **Questions, Saves & Setup Help:** Use **[GitHub Discussions (Q&A)](https://github.com/gamingwithhomie/larp/discussions)** or join **[Fluxer](https://fluxer.gg/AIsq2bg7)** (keep **GitHub Issues** for bug reports with `zip-logs`).
 >
